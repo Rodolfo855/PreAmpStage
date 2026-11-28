@@ -5873,6 +5873,16 @@
 	)
 	(wire
 		(pts
+			(xy 277.622 126.746) (xy 281.94 126.746)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d5225b6-7820-4834-916e-da4db807998f")
+	)
+	(wire
+		(pts
 			(xy 274.574 73.66) (xy 274.574 74.422)
 		)
 		(stroke
@@ -9777,6 +9787,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "AUDIOVU"
+		(shape output)
+		(at 281.94 126.746 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "664069a0-c461-4201-90da-a23d29057894")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 292.9687 126.746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -23115,6 +23147,71 @@
 			(project ""
 				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c"
 					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 277.622 126.746 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eac4a998-db86-4cbe-a8ed-9f55099e7c87")
+		(property "Reference" "TP65"
+			(at 277.622 121.666 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 277.622 124.206 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C5277086_TEST-TH_BD2_54-P1_4_RED"
+			(at 277.622 121.666 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 277.622 121.666 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 277.622 126.746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c5bceb58-112f-4e89-b42c-d4309eed7b96")
+		)
+		(instances
+			(project "ClassD"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c"
+					(reference "TP65")
 					(unit 1)
 				)
 			)
