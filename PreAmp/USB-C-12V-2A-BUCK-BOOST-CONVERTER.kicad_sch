@@ -7038,7 +7038,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "1uF"
 			(at 131.064 154.94 90)
 			(effects
 				(font
@@ -7495,7 +7495,7 @@
 				)
 			)
 		)
-		(property "Value" "1k-0805"
+		(property "Value" "0R -0805"
 			(at 134.62 148.59 90)
 			(effects
 				(font
@@ -8465,7 +8465,7 @@
 				)
 			)
 		)
-		(property "Value" "10k-0805"
+		(property "Value" "0R 0805"
 			(at 99.822 172.974 90)
 			(effects
 				(font
