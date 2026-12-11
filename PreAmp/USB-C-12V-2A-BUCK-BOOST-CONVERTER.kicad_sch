@@ -4063,7 +4063,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR022")
 					(unit 1)
 				)
@@ -4147,6 +4147,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "C12")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4209,6 +4215,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR016")
 					(unit 1)
 				)
@@ -4288,6 +4300,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "C4")
 					(unit 1)
 				)
@@ -4378,7 +4396,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "LED2")
 					(unit 1)
 				)
@@ -4444,6 +4462,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR025")
 					(unit 1)
 				)
@@ -4527,6 +4551,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "C3")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4601,6 +4631,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "R4")
 					(unit 1)
 				)
@@ -4692,7 +4728,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "LED1")
 					(unit 1)
 				)
@@ -4776,6 +4812,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "C9")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4845,7 +4887,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "R6")
 					(unit 1)
 				)
@@ -4924,6 +4966,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "C5")
 					(unit 1)
 				)
@@ -5057,7 +5105,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "U1")
 					(unit 1)
 				)
@@ -5123,6 +5171,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR023")
 					(unit 1)
 				)
@@ -5193,6 +5247,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5255,6 +5315,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR014")
 					(unit 1)
 				)
@@ -5338,6 +5404,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "C7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5409,7 +5481,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "J1")
 					(unit 1)
 				)
@@ -5528,7 +5600,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "U2")
 					(unit 1)
 				)
@@ -5612,6 +5684,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "C10")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5691,6 +5769,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "C2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5753,6 +5837,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR020")
 					(unit 1)
 				)
@@ -5822,6 +5912,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5883,6 +5979,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR04")
 					(unit 1)
 				)
@@ -5953,6 +6055,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6015,6 +6123,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR02")
 					(unit 1)
 				)
@@ -6106,7 +6220,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "L1")
 					(unit 1)
 				)
@@ -6190,6 +6304,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "C11")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6252,6 +6372,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR010")
 					(unit 1)
 				)
@@ -6334,6 +6460,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "R5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6399,6 +6531,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6460,6 +6598,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR026")
 					(unit 1)
 				)
@@ -6544,7 +6688,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "C1")
 					(unit 1)
 				)
@@ -6615,6 +6759,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6676,6 +6826,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR07")
 					(unit 1)
 				)
@@ -6745,6 +6901,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "R8")
 					(unit 1)
 				)
@@ -6862,7 +7024,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "U3")
 					(unit 1)
 				)
@@ -6935,7 +7097,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "C13")
 					(unit 1)
 				)
@@ -7001,6 +7163,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR021")
 					(unit 1)
 				)
@@ -7085,7 +7253,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "R1")
 					(unit 1)
 				)
@@ -7152,6 +7320,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR08")
 					(unit 1)
 				)
@@ -7235,7 +7409,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "R3")
 					(unit 1)
 				)
@@ -7302,6 +7476,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR015")
 					(unit 1)
 				)
@@ -7374,7 +7554,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "R7")
 					(unit 1)
 				)
@@ -7444,6 +7624,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7507,6 +7693,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "R9")
 					(unit 1)
 				)
@@ -7589,6 +7781,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "C6")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7650,6 +7848,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR03")
 					(unit 1)
 				)
@@ -7716,6 +7920,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR019")
 					(unit 1)
 				)
@@ -7799,6 +8009,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "R2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7860,6 +8076,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR05")
 					(unit 1)
 				)
@@ -7943,7 +8165,7 @@
 				)
 			)
 			(project ""
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/b8415f23-6c89-4369-a2e2-490e7407b94a"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "C8")
 					(unit 1)
 				)
@@ -8009,6 +8231,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR027")
 					(unit 1)
 				)
@@ -8079,6 +8307,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8140,6 +8374,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR028")
 					(unit 1)
 				)
@@ -8206,6 +8446,12 @@
 		(instances
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/f00a0146-1e8a-4350-8e7c-b38eb693fd7a"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "#PWR012")
 					(unit 1)
 				)
@@ -8277,12 +8523,12 @@
 					(unit 1)
 				)
 			)
+			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "R10")
+					(unit 1)
+				)
+			)
 		)
 	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
 )

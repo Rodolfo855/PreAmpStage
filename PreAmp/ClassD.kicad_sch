@@ -6553,6 +6553,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 207.01) (xy 170.18 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4df280e2-2cf2-4c39-9073-ded5dcd27879")
+	)
+	(wire
+		(pts
 			(xy 226.822 148.844) (xy 226.822 149.352)
 		)
 		(stroke
@@ -8073,7 +8083,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.656 205.74) (xy 168.656 204.47)
+			(xy 170.18 204.47) (xy 170.18 207.01)
 		)
 		(stroke
 			(width 0)
@@ -8800,16 +8810,6 @@
 			(type default)
 		)
 		(uuid "dac33e40-6756-4827-977c-48dc98a47445")
-	)
-	(wire
-		(pts
-			(xy 179.578 205.74) (xy 168.656 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db0fce2d-8f0f-4a46-bf4b-dbf6a05354d9")
 	)
 	(wire
 		(pts
@@ -23142,7 +23142,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 168.656 204.47 0)
+		(at 170.18 204.47 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23150,7 +23150,7 @@
 		(dnp no)
 		(uuid "e7a74952-de38-4b69-8381-feb0383eefc5")
 		(property "Reference" "#PWR086"
-			(at 168.656 208.28 0)
+			(at 170.18 208.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23159,7 +23159,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 168.656 200.66 0)
+			(at 170.18 200.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23167,7 +23167,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.656 204.47 0)
+			(at 170.18 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23176,7 +23176,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.656 204.47 0)
+			(at 170.18 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23185,7 +23185,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 168.656 204.47 0)
+			(at 170.18 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24359,8 +24359,8 @@
 		)
 	)
 	(sheet
-		(at 179.578 200.66)
-		(size 27.94 13.462)
+		(at 177.8 199.39)
+		(size 30.48 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -24372,9 +24372,9 @@
 		(fill
 			(color 0 0 0 0.0000)
 		)
-		(uuid "b8415f23-6c89-4369-a2e2-490e7407b94a")
-		(property "Sheetname" "USBCPD-12V"
-			(at 179.578 199.9484 0)
+		(uuid "3058968a-5850-4b51-a73f-763ea9a4c918")
+		(property "Sheetname" "USB-C PD & eFuse"
+			(at 177.8 198.6784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24383,17 +24383,17 @@
 			)
 		)
 		(property "Sheetfile" "USB-C-12V-2A-BUCK-BOOST-CONVERTER.kicad_sch"
-			(at 162.56 214.63 0)
+			(at 214.376 215.646 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
-				(justify left top)
+				(justify right top)
 			)
 		)
 		(pin "+12V" output
-			(at 179.578 205.74 180)
-			(uuid "bc742b46-4c64-4848-a70b-ff9a58d84a20")
+			(at 177.8 207.01 180)
+			(uuid "840f2de5-28ac-41be-882a-f28690e27f6d")
 			(effects
 				(font
 					(size 1.27 1.27)
