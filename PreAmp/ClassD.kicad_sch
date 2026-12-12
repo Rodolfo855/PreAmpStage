@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "fdc31853-4cdf-4258-8ce4-3d650134335c")
-	(paper "User" 355.6 233.68)
+	(paper "User" 406.4 233.68)
 	(title_block
 		(title "PreAmplifer - Victor Rosales")
 	)
@@ -4620,7 +4620,7 @@
 	)
 	(text "* All capacitors (C) should be rated at least 25V"
 		(exclude_from_sim no)
-		(at 271.526 193.04 0)
+		(at 324.358 192.786 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -4671,6 +4671,16 @@
 			)
 		)
 		(uuid "4c17a60f-53f0-4d1e-97f1-2b8182ab36fd")
+	)
+	(text "~5mA\nEach"
+		(exclude_from_sim no)
+		(at 245.11 151.13 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+		)
+		(uuid "53d98b08-cac0-43c4-a62f-6ae2779722f3")
 	)
 	(text "330nF"
 		(exclude_from_sim no)
@@ -4748,7 +4758,7 @@
 	)
 	(text "* All resistors (R) should handle at least 1/4 W"
 		(exclude_from_sim no)
-		(at 271.018 196.85 0)
+		(at 323.85 196.596 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -4812,7 +4822,7 @@
 	)
 	(text "USB-C PD ( 12V )"
 		(exclude_from_sim no)
-		(at 188.976 195.326 0)
+		(at 217.932 194.564 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -4824,7 +4834,7 @@
 	)
 	(text "* RV2 Should be adjusted to 50% duty cycle\nin either PWM or !PWM when no audio is connected"
 		(exclude_from_sim no)
-		(at 237.744 201.93 0)
+		(at 290.576 201.676 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -4988,6 +4998,16 @@
 			)
 		)
 		(uuid "fdbc3686-d965-45bb-961a-024f7cc8cfdb")
+	)
+	(text "Current Set\nLEDs"
+		(exclude_from_sim no)
+		(at 236.982 155.956 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+		)
+		(uuid "fe75d495-6e40-471f-9f01-c46cc661379c")
 	)
 	(junction
 		(at 261.62 67.564)
@@ -5433,7 +5453,7 @@
 	)
 	(bus
 		(pts
-			(xy 160.02 190.246) (xy 220.98 190.246)
+			(xy 186.69 190.246) (xy 247.65 190.246)
 		)
 		(stroke
 			(width 0.508)
@@ -6553,7 +6573,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 207.01) (xy 170.18 207.01)
+			(xy 204.47 207.01) (xy 196.85 207.01)
 		)
 		(stroke
 			(width 0)
@@ -8083,7 +8103,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 204.47) (xy 170.18 207.01)
+			(xy 196.85 204.47) (xy 196.85 207.01)
 		)
 		(stroke
 			(width 0)
@@ -8563,7 +8583,7 @@
 	)
 	(bus
 		(pts
-			(xy 220.98 190.246) (xy 220.98 218.186)
+			(xy 247.65 190.246) (xy 247.65 218.186)
 		)
 		(stroke
 			(width 0.508)
@@ -9103,7 +9123,7 @@
 	)
 	(bus
 		(pts
-			(xy 160.02 218.186) (xy 220.98 218.186)
+			(xy 186.69 218.186) (xy 247.65 218.186)
 		)
 		(stroke
 			(width 0.508)
@@ -9273,7 +9293,7 @@
 	)
 	(bus
 		(pts
-			(xy 160.02 190.246) (xy 160.02 218.186)
+			(xy 186.69 190.246) (xy 186.69 218.186)
 		)
 		(stroke
 			(width 0.508)
@@ -18622,7 +18642,7 @@
 				)
 			)
 		)
-		(property "Value" "1.2k"
+		(property "Value" "2.2k"
 			(at 239.776 152.146 90)
 			(effects
 				(font
@@ -23142,7 +23162,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 170.18 204.47 0)
+		(at 196.85 204.47 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23150,7 +23170,7 @@
 		(dnp no)
 		(uuid "e7a74952-de38-4b69-8381-feb0383eefc5")
 		(property "Reference" "#PWR086"
-			(at 170.18 208.28 0)
+			(at 196.85 208.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23159,7 +23179,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 170.18 200.66 0)
+			(at 196.85 200.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23167,7 +23187,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 204.47 0)
+			(at 196.85 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23176,7 +23196,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 204.47 0)
+			(at 196.85 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23185,7 +23205,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 170.18 204.47 0)
+			(at 196.85 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24359,7 +24379,7 @@
 		)
 	)
 	(sheet
-		(at 177.8 199.39)
+		(at 204.47 199.39)
 		(size 30.48 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -24374,7 +24394,7 @@
 		)
 		(uuid "3058968a-5850-4b51-a73f-763ea9a4c918")
 		(property "Sheetname" "USB-C PD & eFuse"
-			(at 177.8 198.6784 0)
+			(at 209.55 198.628 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24383,7 +24403,7 @@
 			)
 		)
 		(property "Sheetfile" "USB-C-12V-2A-BUCK-BOOST-CONVERTER.kicad_sch"
-			(at 214.376 215.646 0)
+			(at 241.046 215.646 0)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -24392,7 +24412,7 @@
 			)
 		)
 		(pin "+12V" output
-			(at 177.8 207.01 180)
+			(at 204.47 207.01 180)
 			(uuid "840f2de5-28ac-41be-882a-f28690e27f6d")
 			(effects
 				(font

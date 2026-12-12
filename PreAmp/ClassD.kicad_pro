@@ -510,7 +510,7 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 50,
+    "annotate_start_num": 0,
     "bom_export_filename": "C:\\Users\\Victor Rosales\\Documents\\PreAmpStage\\GeberREV1.0\\BOM\\PreAmpREV1.0_BOM.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
