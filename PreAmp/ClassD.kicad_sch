@@ -4682,16 +4682,6 @@
 		)
 		(uuid "53d98b08-cac0-43c4-a62f-6ae2779722f3")
 	)
-	(text "330nF"
-		(exclude_from_sim no)
-		(at 48.514 101.346 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-		)
-		(uuid "5b4bf668-3b43-4c93-8bc8-ae2cb852a5bf")
-	)
 	(text "10k"
 		(exclude_from_sim no)
 		(at 159.004 74.93 0)
@@ -4745,16 +4735,6 @@
 			)
 		)
 		(uuid "72c68465-76ea-436b-b72a-3609b2416252")
-	)
-	(text "10k"
-		(exclude_from_sim no)
-		(at 55.626 101.854 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "75733dce-f5d6-48d5-a42b-b1d66f46bad7")
 	)
 	(text "* All resistors (R) should handle at least 1/4 W"
 		(exclude_from_sim no)
@@ -4845,7 +4825,7 @@
 		)
 		(uuid "a008932c-d77f-48f0-a2e3-b211f9727327")
 	)
-	(text "Fc~48Hz\nMidBase"
+	(text "Fc~33.8Hz\nMidBase"
 		(exclude_from_sim no)
 		(at 50.8 92.71 0)
 		(effects
@@ -4949,16 +4929,6 @@
 		)
 		(uuid "e634783a-0a42-402a-834e-74738354c1f2")
 	)
-	(text "10k"
-		(exclude_from_sim no)
-		(at 96.774 99.314 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f22242a1-e5b9-4e7b-83a0-4fca68d3f223")
-	)
 	(text "Gain\n(1-11)X"
 		(exclude_from_sim no)
 		(at 76.2 113.792 0)
@@ -4969,27 +4939,7 @@
 		)
 		(uuid "f26795f1-5fc9-4eb3-b8fb-d7da26859861")
 	)
-	(text "330nF"
-		(exclude_from_sim no)
-		(at 104.394 98.298 0)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-		)
-		(uuid "f2c2cb3c-96ba-4dc7-9991-c75ecc1e54a0")
-	)
-	(text "100nF"
-		(exclude_from_sim no)
-		(at 75.184 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f2f6734d-1f78-4576-b4c9-e2571aa5d314")
-	)
-	(text "Fc~48Hz\nMidBase"
+	(text "Fc~33.8Hz\nMidBase"
 		(exclude_from_sim no)
 		(at 99.568 91.948 0)
 		(effects
@@ -11452,12 +11402,11 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 96.52 97.79 90)
+			(at 96.52 99.06 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
@@ -13518,13 +13467,12 @@
 				)
 			)
 		)
-		(property "Value" "330nF"
-			(at 104.267 97.79 90)
+		(property "Value" "470nF"
+			(at 104.14 97.79 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
@@ -16135,13 +16083,12 @@
 				)
 			)
 		)
-		(property "Value" "330nF"
-			(at 48.8061 107.95 90)
+		(property "Value" "470nF"
+			(at 48.26 101.6 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
@@ -18213,7 +18160,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
@@ -18342,12 +18288,11 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 55.88 100.33 90)
+			(at 55.88 101.6 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
