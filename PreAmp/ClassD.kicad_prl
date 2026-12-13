@@ -13,7 +13,7 @@
       "shapes": 1.0,
       "tracks": 1.0,
       "vias": 1.0,
-      "zones": 0.6
+      "zones": 0.7599999904632568
     },
     "selection_filter": {
       "dimensions": true,
@@ -50,7 +50,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_55555557_d755ff7f",
+    "visible_layers": "00000000_00000000_00000000_aa00aa2f",
     "zone_display_mode": 0
   },
   "git": {
