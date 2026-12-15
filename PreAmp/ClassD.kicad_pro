@@ -510,7 +510,7 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 0,
+    "annotate_start_num": 200,
     "bom_export_filename": "C:\\Users\\Victor Rosales\\Documents\\PreAmpStage\\GeberREV1.0\\BOM\\PreAmpREV1.0_BOM.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
@@ -668,6 +668,10 @@
     [
       "3058968a-5850-4b51-a73f-763ea9a4c918",
       "USB-C PD & eFuse"
+    ],
+    [
+      "f5a94ee6-5301-4c30-b28a-9b051759776d",
+      "FullBridge Power Stage"
     ]
   ],
   "text_variables": {}
