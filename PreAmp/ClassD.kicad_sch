@@ -13745,7 +13745,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "lcsc_footprints:C437199_SMA_L4_4-W2_6-LS5_0-RD"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 170.942 171.196 0)
 			(effects
 				(font
@@ -18365,7 +18365,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "lcsc_footprints:C437199_SMA_L4_4-W2_6-LS5_0-RD"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 188.214 154.178 0)
 			(effects
 				(font
