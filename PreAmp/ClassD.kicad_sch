@@ -4596,7 +4596,7 @@
 		)
 		(uuid "1e656d32-80d4-44e1-811c-0bdea23f4c69")
 	)
-	(text "LED stays ON\nuntil it reaches\n0.24V = ~95%\nDuty Cyle (PWM)\n~48% if Single Ended"
+	(text "Amber LED stays ON\nuntil it reaches\n0.24V = ~95%\nDuty Cyle (PWM)\n~48% if Single Ended"
 		(exclude_from_sim no)
 		(at 305.816 39.878 0)
 		(effects
@@ -11186,7 +11186,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "lcsc_footprints:C437199_SMA_L4_4-W2_6-LS5_0-RD"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 170.434 60.96 0)
 			(effects
 				(font

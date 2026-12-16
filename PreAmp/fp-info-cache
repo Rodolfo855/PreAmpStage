@@ -1,4 +1,4 @@
-26815945132338985
+26823134828869186
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -106393,6 +106393,13 @@ C2297_LED0805-R-RD
 2
 2
 lcsc_footprints
+C2968_SOIC-16_L10_3-W7_5-P1_27-LS10_3-BL
+
+
+0
+16
+16
+lcsc_footprints
 C6987_SOIC-8_L4_9-W3_9-P1_27-LS6_0-BL
 
 
@@ -106456,6 +106463,13 @@ C437199_SMA_L4_4-W2_6-LS5_0-RD
 2
 2
 lcsc_footprints
+C544399_HTSSOP-16_L5_0-W4_4-P0_65-LS6_4-BL-EP2_5
+
+
+0
+17
+17
+lcsc_footprints
 C970725_ESSOP-10_L4_9-W3_9-P1_0-LS6_0-TL-EP
 
 
@@ -106483,6 +106497,20 @@ C2847175_DC-IN-TH_KH-DC-007B-2_1G
 0
 7
 3
+lcsc_footprints
+C2847587_IND-SMD_L13_5-W12_6_TMPA1265SP-100MN-D
+
+
+0
+2
+2
+lcsc_footprints
+C2848908_SW-TH_SS-22F04-G050
+
+
+0
+8
+8
 lcsc_footprints
 C2865059_SOIC-8_L4_9-W3_9-P1_27-LS6_0-BL
 
