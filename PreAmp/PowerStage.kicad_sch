@@ -6301,7 +6301,7 @@
 		)
 		(uuid "f4aac36e-d25e-4e20-a94f-36f01443d291")
 	)
-	(text "Power Good\nIndicator"
+	(text "V_JACK_RAW\nIndicator"
 		(exclude_from_sim no)
 		(at 123.19 175.26 0)
 		(effects
@@ -10831,6 +10831,28 @@
 			)
 		)
 	)
+	(global_label "V_JACK_RAW"
+		(shape output)
+		(at 115.57 167.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "32134236-caab-4177-9579-f88d2150fd37")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 127.102 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "VBUS_RAW_POWER"
 		(shape input)
 		(at 93.98 128.27 180)
@@ -11130,28 +11152,6 @@
 		(uuid "6d974c02-4985-4982-810a-736f38d13501")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 70.1742 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "V_SPEAKER"
-		(shape output)
-		(at 115.57 167.64 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left)
-		)
-		(uuid "6dd41493-07f9-4822-99ac-01728ca7437e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.3278 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17418,7 +17418,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc_footprints:C1973121_SMB_L4_4-W3_6-LS5_4-RD"
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 43.18 102.87 0)
 			(effects
 				(font
@@ -18759,7 +18759,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L24.0mm_W8.3mm_P22.50mm_MKT"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"
 			(at 148.59 46.99 0)
 			(effects
 				(font

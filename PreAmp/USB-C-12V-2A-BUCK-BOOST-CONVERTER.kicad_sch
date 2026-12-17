@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "f00a0146-1e8a-4350-8e7c-b38eb693fd7a")
-	(paper "User" 304.8 243.84)
+	(paper "User" 304.8 259.08)
 	(lib_symbols
 		(symbol "0805_1"
 			(pin_names
@@ -4772,7 +4772,7 @@
 	)
 	(bus
 		(pts
-			(xy 276.86 200.66) (xy 276.86 127)
+			(xy 276.86 204.47) (xy 276.86 127)
 		)
 		(stroke
 			(width 0.508)
@@ -4802,7 +4802,7 @@
 	)
 	(bus
 		(pts
-			(xy 177.8 200.66) (xy 276.86 200.66)
+			(xy 177.8 204.47) (xy 276.86 204.47)
 		)
 		(stroke
 			(width 0.508)
@@ -5102,7 +5102,7 @@
 	)
 	(bus
 		(pts
-			(xy 177.8 127) (xy 177.8 200.66)
+			(xy 177.8 127) (xy 177.8 204.47)
 		)
 		(stroke
 			(width 0.508)
@@ -8069,7 +8069,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc_footprints:C1973121_SMB_L4_4-W3_6-LS5_4-RD"
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 48.26 146.05 0)
 			(effects
 				(font
@@ -10005,7 +10005,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc_footprints:C1973121_SMB_L4_4-W3_6-LS5_4-RD"
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 38.1 66.04 0)
 			(effects
 				(font
@@ -10032,7 +10032,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C1973121"
+		(property "LCSC" "C19077566"
 			(at 48.26 66.04 0)
 			(effects
 				(font
