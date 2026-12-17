@@ -24011,7 +24011,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "../../StereoClassD/PowerStage/PowerStage.kicad_sch"
+		(property "Sheetfile" "PowerStage.kicad_sch"
 			(at 327.66 95.8346 0)
 			(effects
 				(font
