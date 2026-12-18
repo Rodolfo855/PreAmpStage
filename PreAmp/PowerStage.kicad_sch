@@ -4708,6 +4708,159 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "lcsc_imported:R82EC3680AA70J"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R82EC3680AA70J"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C3768335_CAP-TH_L7_2-W5_0-P5_00-D0_5"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401161022_KEMET-R82EC3680AA70J_C3768335.pdf"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "R82EC3680AA70J"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C3768335"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "KEMET(基美)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R82EC3680AA70J_1_1"
+				(polyline
+					(pts
+						(xy -0.508 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.032) (xy -0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "lcsc_imported:SS-22F04-G050"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -7139,16 +7292,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 46.99) (xy 156.21 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19eb3898-8d0a-4520-9ef5-ca7e5e5a2b04")
-	)
-	(wire
-		(pts
 			(xy 91.44 55.88) (xy 91.44 58.42)
 		)
 		(stroke
@@ -7986,6 +8129,16 @@
 			(type default)
 		)
 		(uuid "4d9319c8-7eb5-4147-b07b-4bcbd320bf1c")
+	)
+	(wire
+		(pts
+			(xy 153.67 46.99) (xy 156.21 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51435851-c0b4-4895-8298-47318e343dbc")
 	)
 	(wire
 		(pts
@@ -9329,6 +9482,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 46.99) (xy 143.51 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6f7467b-113a-48c1-a564-8b6188e24fdf")
+	)
+	(wire
+		(pts
 			(xy 60.96 176.53) (xy 60.96 177.8)
 		)
 		(stroke
@@ -10016,16 +10179,6 @@
 			(type default)
 		)
 		(uuid "d1459ed4-af95-493e-9137-e92538fb04c5")
-	)
-	(wire
-		(pts
-			(xy 140.97 46.99) (xy 146.05 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4461a09-c4cd-4570-95bc-e2ebb5cebd8a")
 	)
 	(wire
 		(pts
@@ -18126,7 +18279,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "1uF"
 			(at 93.98 205.74 90)
 			(effects
 				(font
@@ -18728,80 +18881,6 @@
 			(project "ClassD"
 				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/f5a94ee6-5301-4c30-b28a-9b051759776d"
 					(reference "U205")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 148.59 46.99 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "89a9d51a-73f2-4b9e-b504-bf7ca9a2f2b6")
-		(property "Reference" "C207"
-			(at 148.59 42.164 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "680nF"
-			(at 148.336 44.196 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"
-			(at 148.59 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 148.59 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 148.59 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "1267a426-1611-473e-8558-1cdd59900535")
-		)
-		(pin "1"
-			(uuid "2c845078-396f-418b-9a34-bbba7277a932")
-		)
-		(instances
-			(project ""
-				(path "/35e7ada8-13ff-43aa-b843-352fc42c8474"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-			(project "ClassD"
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/f5a94ee6-5301-4c30-b28a-9b051759776d"
-					(reference "C207")
 					(unit 1)
 				)
 			)
@@ -24055,6 +24134,91 @@
 		)
 	)
 	(symbol
+		(lib_id "lcsc_imported:R82EC3680AA70J")
+		(at 148.59 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "efc78aa5-09da-4c2d-b873-b1807c5a278a")
+		(property "Reference" "C207"
+			(at 148.59 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "680nF"
+			(at 148.59 43.688 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C3768335_CAP-TH_L7_2-W5_0-P5_00-D0_5"
+			(at 148.59 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401161022_KEMET-R82EC3680AA70J_C3768335.pdf"
+			(at 146.304 46.863 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "R82EC3680AA70J"
+			(at 148.59 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C3768335"
+			(at 148.59 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "KEMET(基美)"
+			(at 148.59 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "da938a98-23d1-4b11-9876-bd2f57ba33c1")
+		)
+		(pin "1"
+			(uuid "84149fee-d666-40a8-9a0e-505ad44281f6")
+		)
+		(instances
+			(project ""
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/f5a94ee6-5301-4c30-b28a-9b051759776d"
+					(reference "C207")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 182.88 177.8 0)
 		(unit 1)
@@ -24746,7 +24910,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "1uF"
 			(at 222.25 130.81 90)
 			(effects
 				(font
