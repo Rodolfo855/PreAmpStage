@@ -1,4 +1,4 @@
-27147539673443786
+27149340503050689
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -107589,6 +107589,13 @@ C3662799_VQFN-10_L2_0-W2_0-P0_45-TL
 0
 10
 10
+lcsc_footprints
+C3768335_CAP-TH_L7_2-W5_0-P5_00-D0_5
+
+
+0
+2
+2
 lcsc_footprints
 C4991936_AUDIO-TH_SJ1-3525NG
 
