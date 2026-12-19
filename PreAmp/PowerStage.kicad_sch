@@ -23634,7 +23634,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 96.52 48.26 0)
+			(at 101.092 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
