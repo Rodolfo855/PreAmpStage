@@ -2202,183 +2202,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "lcsc_imported:470uF_16V"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0 1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "470uF 16V"
-				(at 0 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "lcsc_footprints:C3341_CAP-SMD_BD8_0-L8_3-W8_3-FD"
-				(at 0 -10.16 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Honor-Elec-RVT1C471M0810_C3341.pdf"
-				(at -2.286 0.127 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "470uF 16V"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC" "C3341"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "HONOR(荣誉)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "470uF_16V_1_1"
-				(polyline
-					(pts
-						(xy -2.54 0.762) (xy -1.524 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 1.27) (xy -2.032 0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 2.032) (xy -0.508 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.2065 -1.8263)
-					(mid 0.5093 0.0849)
-					(end 1.3259 1.9482)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "lcsc_imported:BZT52C5V1S_C19077440"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2800,6 +2623,169 @@
 						)
 					)
 					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lcsc_imported:EEUFM1H471"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "EEUFM1H471"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C178692_CAP-TH_BD12_5-P5_00-D0_6-FD"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_PANASONIC-EEUFM1H471_C178692.pdf"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "EEUFM1H471"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C178692"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "PANASONIC(松下)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EEUFM1H471_1_1"
+				(rectangle
+					(start -2.54 1.524)
+					(end -1.524 1.4986)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0.762) (xy 2.54 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.032 2.032)
+					(end -2.0066 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(arc
+					(start -2.54 -1.016)
+					(mid -1.3327 -0.426)
+					(end 0 -0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.254)
+					(mid 1.3336 -0.4232)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 6.35 270)
+					(length 4.318)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -6.35 90)
+					(length 4.826)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1 1)
@@ -6471,12 +6457,6 @@
 		(uuid "090d4e7a-e487-4636-80e9-9d8c3a1657ba")
 	)
 	(junction
-		(at 179.07 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0a4bf72e-dadd-4907-a475-031c5d1dd4d4")
-	)
-	(junction
 		(at 189.23 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6505,6 +6485,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1bdb2330-6611-42b5-b763-f7377a068594")
+	)
+	(junction
+		(at 179.07 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2753f371-9deb-4dab-979c-7193eb5446c8")
 	)
 	(junction
 		(at 111.76 251.46)
@@ -6699,6 +6685,12 @@
 		(uuid "945700c8-7d02-4d60-9dd2-ef652eadac87")
 	)
 	(junction
+		(at 124.46 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "992f160b-ad69-4614-8b55-718aaa194263")
+	)
+	(junction
 		(at 46.99 195.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6769,12 +6761,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c186ac7f-0226-43bd-8e3e-66e13b3ae9d2")
-	)
-	(junction
-		(at 124.46 30.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c5f3d67b-521e-4bc8-9160-4e9f6c43ef8e")
 	)
 	(junction
 		(at 74.93 31.75)
@@ -6976,6 +6962,16 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 29.21) (xy 179.07 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00ba0b62-f75e-41ed-bcbe-3aaf2bbb1f8e")
+	)
+	(wire
+		(pts
 			(xy 212.09 62.23) (xy 212.09 66.04)
 		)
 		(stroke
@@ -7056,6 +7052,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 30.48) (xy 128.27 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0759ff0b-8e9d-4717-b649-05b9f2fc9a9d")
+	)
+	(wire
+		(pts
 			(xy 62.23 200.66) (xy 64.77 200.66)
 		)
 		(stroke
@@ -7083,16 +7089,6 @@
 			(type default)
 		)
 		(uuid "09a7cc41-82e4-47f8-be40-0e53c6d30c7a")
-	)
-	(wire
-		(pts
-			(xy 153.67 31.75) (xy 158.75 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09d03d95-4768-4a17-bd2e-bb744230e9e1")
 	)
 	(wire
 		(pts
@@ -7186,7 +7182,17 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 20.32) (xy 179.07 31.75)
+			(xy 158.75 29.21) (xy 153.67 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fd4b34a-edfb-4c8b-a381-513cf719dcda")
+	)
+	(wire
+		(pts
+			(xy 179.07 20.32) (xy 179.07 29.21)
 		)
 		(stroke
 			(width 0)
@@ -7306,16 +7312,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 19.05) (xy 124.46 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "173ae954-2e05-47c7-b700-551087d07ff1")
-	)
-	(wire
-		(pts
 			(xy 198.12 57.15) (xy 203.2 57.15)
 		)
 		(stroke
@@ -7363,16 +7359,6 @@
 			(type default)
 		)
 		(uuid "1a27edbe-0765-4769-b49e-2223dbcee079")
-	)
-	(wire
-		(pts
-			(xy 179.07 31.75) (xy 179.07 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c310bb1-5d76-4e59-b6a1-e7fbc8e5c181")
 	)
 	(wire
 		(pts
@@ -7513,6 +7499,16 @@
 			(type default)
 		)
 		(uuid "22e18025-1b87-48e5-8965-004b35186d19")
+	)
+	(wire
+		(pts
+			(xy 179.07 29.21) (xy 179.07 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22e3041a-c309-4c40-88fd-b118fc8f87e9")
 	)
 	(wire
 		(pts
@@ -8306,16 +8302,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 30.48) (xy 144.78 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55f2211e-121d-4cb1-b74e-bf499baaea52")
-	)
-	(wire
-		(pts
 			(xy 83.82 140.97) (xy 78.74 140.97)
 		)
 		(stroke
@@ -8496,16 +8482,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 31.75) (xy 153.67 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "619def9c-dc31-4081-a5a8-63c24d3f5772")
-	)
-	(wire
-		(pts
 			(xy 210.82 41.91) (xy 215.9 41.91)
 		)
 		(stroke
@@ -8596,7 +8572,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 30.48) (xy 124.46 33.02)
+			(xy 124.46 19.05) (xy 124.46 30.48)
 		)
 		(stroke
 			(width 0)
@@ -9163,16 +9139,6 @@
 			(type default)
 		)
 		(uuid "8c329542-081d-47b3-92cd-132e3b4ebe26")
-	)
-	(wire
-		(pts
-			(xy 124.46 30.48) (xy 129.54 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8cab3dd0-8098-4f35-81eb-d52171fd5f85")
 	)
 	(wire
 		(pts
@@ -10376,16 +10342,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 31.75) (xy 179.07 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d60034ee-1acf-4efb-86f2-bb9c5eeeb5fa")
-	)
-	(wire
-		(pts
 			(xy 91.44 134.62) (xy 97.79 134.62)
 		)
 		(stroke
@@ -10613,6 +10569,26 @@
 			(type default)
 		)
 		(uuid "e920b9f5-a60a-4f6c-80c8-a0964a8654db")
+	)
+	(wire
+		(pts
+			(xy 140.97 30.48) (xy 144.78 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9409065-7240-4376-8798-8b354d0cce05")
+	)
+	(wire
+		(pts
+			(xy 153.67 29.21) (xy 153.67 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e99e3fe6-bb4b-4cea-8edd-6ea6d97e5f45")
 	)
 	(wire
 		(pts
@@ -10903,6 +10879,16 @@
 			(type default)
 		)
 		(uuid "faab86eb-b4b3-4768-ba09-674079ac74c6")
+	)
+	(wire
+		(pts
+			(xy 124.46 30.48) (xy 124.46 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faad6a8d-034a-49fa-9636-c6c5e9eaea60")
 	)
 	(wire
 		(pts
@@ -14594,98 +14580,6 @@
 			(project "ClassD"
 				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/f5a94ee6-5301-4c30-b28a-9b051759776d"
 					(reference "U206")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lcsc_imported:470uF_16V")
-		(at 133.35 30.48 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "361f2a6c-4883-4231-8686-699fa947280c")
-		(property "Reference" "C206"
-			(at 132.7429 23.622 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "470uF 16V"
-			(at 132.7429 26.162 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
-			(at 133.35 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Honor-Elec-RVT1C471M0810_C3341.pdf"
-			(at 131.064 30.353 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "470uF 16V"
-			(at 133.35 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C178692"
-			(at 133.35 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "HONOR(荣誉)"
-			(at 133.35 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "2cc271be-6587-4f76-b2d0-f403f6b4fe5a")
-		)
-		(pin "1"
-			(uuid "cff82aaa-6016-43ab-8e56-380a5935cf8c")
-		)
-		(instances
-			(project ""
-				(path "/35e7ada8-13ff-43aa-b843-352fc42c8474"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-			(project "ClassD"
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/f5a94ee6-5301-4c30-b28a-9b051759776d"
-					(reference "C206")
 					(unit 1)
 				)
 			)
@@ -20438,6 +20332,92 @@
 		)
 	)
 	(symbol
+		(lib_id "lcsc_imported:EEUFM1H471")
+		(at 165.1 29.21 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ef5ab72-62ae-4130-9ded-69556b0bea33")
+		(property "Reference" "C208"
+			(at 165.354 21.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EEUFM1H471"
+			(at 165.354 24.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C178692_CAP-TH_BD12_5-P5_00-D0_6-FD"
+			(at 154.94 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_PANASONIC-EEUFM1H471_C178692.pdf"
+			(at 165.227 26.924 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "EEUFM1H471"
+			(at 165.1 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C178692"
+			(at 165.1 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "PANASONIC(松下)"
+			(at 165.1 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a7e42041-ff4e-47dc-84d0-f553061eb624")
+		)
+		(pin "2"
+			(uuid "f0541559-a81e-4fe2-9313-ae4ef9b5463e")
+		)
+		(instances
+			(project "ClassD"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/f5a94ee6-5301-4c30-b28a-9b051759776d"
+					(reference "C208")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 30.48 137.16 0)
 		(unit 1)
@@ -23084,6 +23064,92 @@
 		)
 	)
 	(symbol
+		(lib_id "lcsc_imported:EEUFM1H471")
+		(at 134.62 30.48 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d6d3adb1-3fbc-46a4-937b-6de26669d346")
+		(property "Reference" "C206"
+			(at 134.874 22.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EEUFM1H471"
+			(at 134.874 25.4 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C178692_CAP-TH_BD12_5-P5_00-D0_6-FD"
+			(at 144.78 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_PANASONIC-EEUFM1H471_C178692.pdf"
+			(at 134.493 32.766 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "EEUFM1H471"
+			(at 134.62 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C178692"
+			(at 134.62 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "PANASONIC(松下)"
+			(at 134.62 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4995961c-d07b-4e16-9209-4ec74a8cc9fb")
+		)
+		(pin "2"
+			(uuid "1ca6b749-3b30-47b8-b87f-e77eb725a13b")
+		)
+		(instances
+			(project ""
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/f5a94ee6-5301-4c30-b28a-9b051759776d"
+					(reference "C206")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 60.96 173.99 0)
 		(unit 1)
@@ -24204,98 +24270,6 @@
 			(project "ClassD"
 				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/f5a94ee6-5301-4c30-b28a-9b051759776d"
 					(reference "#PWR0213")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lcsc_imported:470uF_16V")
-		(at 162.56 31.75 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eb460e0a-990c-4ef9-a277-709d50a95600")
-		(property "Reference" "C208"
-			(at 163.167 25.146 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "470uF 16V"
-			(at 163.167 27.686 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
-			(at 162.56 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Honor-Elec-RVT1C471M0810_C3341.pdf"
-			(at 164.846 31.877 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "470uF 16V"
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C178692"
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "HONOR(荣誉)"
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "f224d1e8-873c-406d-a262-82e53f4dfcb1")
-		)
-		(pin "1"
-			(uuid "ec04e520-07ba-4f42-8b6b-2cabb3311c08")
-		)
-		(instances
-			(project "PowerStage"
-				(path "/35e7ada8-13ff-43aa-b843-352fc42c8474"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-			(project "ClassD"
-				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/f5a94ee6-5301-4c30-b28a-9b051759776d"
-					(reference "C208")
 					(unit 1)
 				)
 			)
