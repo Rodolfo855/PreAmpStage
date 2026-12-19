@@ -14625,7 +14625,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
 			(at 133.35 40.64 0)
 			(effects
 				(font
@@ -14652,7 +14652,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2837182"
+		(property "LCSC" "C178692"
 			(at 133.35 30.48 0)
 			(effects
 				(font
@@ -24235,7 +24235,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
 			(at 162.56 21.59 0)
 			(effects
 				(font
@@ -24262,7 +24262,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2837182"
+		(property "LCSC" "C178692"
 			(at 162.56 31.75 0)
 			(effects
 				(font
