@@ -12481,7 +12481,7 @@
 		(dnp no)
 		(uuid "17ce506c-3950-493a-9823-0a61aac501e6")
 		(property "Reference" "R60"
-			(at 153.67 82.5499 0)
+			(at 161.798 82.042 0)
 			(effects
 				(font
 					(size 1.27 1.27)
