@@ -25577,7 +25577,8 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 107.95 40.64 90)
+		(at 107.95 40.64 270)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
