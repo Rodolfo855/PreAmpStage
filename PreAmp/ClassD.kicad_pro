@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.8,
-          "height": 1.8,
-          "width": 1.8
+          "drill": 0.0,
+          "height": 10.8,
+          "width": 9.4
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -497,7 +497,12 @@
       "version": 4
     },
     "net_colors": {
-      "GND": "rgb(59, 33, 255)"
+      "GND": "rgb(81, 127, 255)",
+      "VBUS": "rgb(255, 149, 23)",
+      "VBUS_RAW": "rgb(70, 255, 165)",
+      "VBUS_RAW_POWER": "rgb(70, 255, 165)",
+      "V_JACK_RAW": "rgb(255, 221, 13)",
+      "V_SPEAKER": "rgb(209, 139, 255)"
     },
     "netclass_assignments": null,
     "netclass_patterns": []

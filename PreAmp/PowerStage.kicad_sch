@@ -16050,7 +16050,8 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 92.71 111.76 180)
+		(at 92.71 111.76 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16058,7 +16059,7 @@
 		(dnp no)
 		(uuid "4f671d36-df37-41ea-b456-1ffe33b84f87")
 		(property "Reference" "R210"
-			(at 91.186 109.982 0)
+			(at 86.614 109.728 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16067,7 +16068,7 @@
 			)
 		)
 		(property "Value" "210k"
-			(at 91.186 112.014 0)
+			(at 86.614 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19090,7 +19091,7 @@
 		(dnp no)
 		(uuid "86247748-dc0d-49a7-ae51-5059848ae5dd")
 		(property "Reference" "C229"
-			(at 88.392 60.452 0)
+			(at 89.154 60.198 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -19099,10 +19100,10 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 87.884 61.722 0)
+			(at 88.138 61.722 0)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 1.016 1.016)
 				)
 				(justify left)
 			)
@@ -22466,10 +22467,10 @@
 		(dnp no)
 		(uuid "bc3d7875-f7c4-47f5-9d63-5156b9168b39")
 		(property "Reference" "C203"
-			(at 97.282 60.706 0)
+			(at 96.774 60.706 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
 				(justify left)
 			)
@@ -22478,7 +22479,7 @@
 			(at 96.52 62.738 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
 				(justify left)
 			)
@@ -24089,7 +24090,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 101.092 48.26 0)
+			(at 97.028 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
