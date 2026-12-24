@@ -3321,6 +3321,12 @@
 		(uuid "267e4890-82f3-4524-a15d-2afd026b585e")
 	)
 	(junction
+		(at 259.08 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a85b95c-b90e-4405-a51f-9a8ded76ec4d")
+	)
+	(junction
 		(at 124.46 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3397,6 +3403,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8220b34f-8aa0-49cb-b025-d1b4d7b580ab")
+	)
+	(junction
+		(at 246.38 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "852017d0-c966-4746-835a-b87fc736a31c")
 	)
 	(junction
 		(at 63.5 55.88)
@@ -4182,6 +4194,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 80.01) (xy 246.38 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "510844ea-fc3a-42c4-a83b-86bf09a046c3")
+	)
+	(wire
+		(pts
 			(xy 64.77 151.13) (xy 67.31 151.13)
 		)
 		(stroke
@@ -4462,6 +4484,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 63.5) (xy 246.38 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7979f83a-10eb-40dd-b18a-672258d77ecb")
+	)
+	(wire
+		(pts
 			(xy 128.27 180.34) (xy 128.27 177.8)
 		)
 		(stroke
@@ -4609,6 +4641,16 @@
 			(type default)
 		)
 		(uuid "90a609d5-4c83-4685-90f9-744c5b7b1c90")
+	)
+	(wire
+		(pts
+			(xy 259.08 74.93) (xy 259.08 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91902bd7-e646-4f9e-a129-f09120d752e3")
 	)
 	(wire
 		(pts
@@ -4900,6 +4942,16 @@
 		)
 		(uuid "b3b03304-1f94-4852-a292-a5f6f57eb738")
 	)
+	(wire
+		(pts
+			(xy 259.08 63.5) (xy 267.97 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b54716e7-ab51-4344-81b7-c5206bfac2ab")
+	)
 	(bus
 		(pts
 			(xy 276.86 116.84) (xy 276.86 20.32)
@@ -5032,6 +5084,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 63.5) (xy 259.08 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4d56f96-d268-44c3-8f4f-9bb8242cb535")
+	)
+	(wire
+		(pts
 			(xy 205.74 140.97) (xy 207.01 140.97)
 		)
 		(stroke
@@ -5072,7 +5134,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 58.42) (xy 242.57 63.5)
+			(xy 267.97 58.42) (xy 267.97 63.5)
 		)
 		(stroke
 			(width 0)
@@ -5182,7 +5244,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 63.5) (xy 242.57 63.5)
+			(xy 232.41 63.5) (xy 246.38 63.5)
 		)
 		(stroke
 			(width 0)
@@ -5399,6 +5461,16 @@
 			(type default)
 		)
 		(uuid "f1240f5e-3541-4e22-888e-4a1d991a97f8")
+	)
+	(wire
+		(pts
+			(xy 259.08 63.5) (xy 259.08 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f16699d2-2429-4671-8244-207f63e800d6")
 	)
 	(wire
 		(pts
@@ -5988,7 +6060,7 @@
 	)
 	(hierarchical_label "+12V"
 		(shape output)
-		(at 242.57 58.42 90)
+		(at 267.97 58.42 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6503,6 +6575,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Polarized_Small_US")
+		(at 259.08 72.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cc9c5a5-d8c0-4f9c-be0c-ef42ba750ed6")
+		(property "Reference" "C234"
+			(at 261.62 70.6881 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF-0805"
+			(at 261.62 73.2282 0)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 259.08 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 259.08 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor, small US symbol"
+			(at 259.08 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 259.08 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "62c53556-5709-4976-82c3-b29b126a31a0")
+		)
+		(pin "2"
+			(uuid "2e283f3d-47aa-491a-83f8-3e2e8b90360f")
+		)
+		(instances
+			(project "ClassD"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "C234")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 205.74 148.59 0)
 		(unit 1)
@@ -6738,6 +6889,72 @@
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 246.38 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2627bdcc-a935-4765-9ced-6a3b6aa28399")
+		(property "Reference" "#PWR0288"
+			(at 246.38 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 246.38 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cd2930d4-58d7-4303-8ac8-3d226f14185e")
+		)
+		(instances
+			(project "ClassD"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "#PWR0288")
 					(unit 1)
 				)
 			)
@@ -10285,6 +10502,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Polarized_Small_US")
+		(at 246.38 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a98c588-ac6b-474e-b961-ee9698b1fa25")
+		(property "Reference" "C233"
+			(at 248.92 75.7681 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF-0805"
+			(at 248.92 78.3082 0)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 246.38 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 246.38 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor, small US symbol"
+			(at 246.38 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 246.38 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "703dd46b-8e67-4588-ac57-39a000c850b6")
+		)
+		(pin "2"
+			(uuid "31289c1f-0f1e-4a36-a707-a4714e8720a5")
+		)
+		(instances
+			(project "ClassD"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "C233")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 97.79 154.94 180)
 		(unit 1)
@@ -11201,6 +11497,72 @@
 			(project "USB-C-12V-2A-BUCK-BOOST-CONVERTER"
 				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 259.08 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d0b37672-4fe6-496a-aac3-bb1770be596a")
+		(property "Reference" "#PWR0289"
+			(at 259.08 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 259.08 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 259.08 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a4ad9373-b162-4bfc-bd60-e0978ac9b4a2")
+		)
+		(instances
+			(project "ClassD"
+				(path "/fdc31853-4cdf-4258-8ce4-3d650134335c/3058968a-5850-4b51-a73f-763ea9a4c918"
+					(reference "#PWR0289")
 					(unit 1)
 				)
 			)
