@@ -6200,7 +6200,7 @@
 		)
 		(uuid "0780a68e-e08b-4b29-9290-f5e805b5342b")
 	)
-	(text "USB-C PD\n5V OR 28V Negotiation"
+	(text "USB-C PD\n5V OR 20V Negotiation"
 		(exclude_from_sim no)
 		(at 90.17 93.726 0)
 		(effects
@@ -6258,7 +6258,7 @@
 		)
 		(uuid "4d3643ee-fe9e-445e-b701-b09997e2f1dd")
 	)
-	(text "210k sets PD\nNegotiation to 28V"
+	(text "120k sets PD\nNegotiation to 20V"
 		(exclude_from_sim no)
 		(at 95.758 105.41 0)
 		(effects
@@ -6301,7 +6301,7 @@
 		)
 		(uuid "78bd7922-956e-4972-b700-29ac6689b8c7")
 	)
-	(text "~32V"
+	(text "~23V"
 		(exclude_from_sim no)
 		(at 193.04 100.584 0)
 		(effects
@@ -12936,7 +12936,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3k"
+		(property "Value" "13k"
 			(at 116.078 185.42 0)
 			(effects
 				(font
@@ -15052,7 +15052,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "10k"
 			(at 64.77 105.41 90)
 			(effects
 				(font
@@ -16067,7 +16067,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "210k"
+		(property "Value" "120k"
 			(at 86.614 111.76 0)
 			(effects
 				(font
@@ -17505,7 +17505,7 @@
 		(dnp no)
 		(uuid "6d53f836-770c-4a19-81b1-8ce68618755e")
 		(property "Reference" "LED204"
-			(at 202.692 102.87 90)
+			(at 202.184 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17664,7 +17664,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3k"
+		(property "Value" "10k"
 			(at 80.518 190.5 0)
 			(effects
 				(font
@@ -19434,7 +19434,7 @@
 		(dnp no)
 		(uuid "8a6188a0-7ea6-45de-8401-b428416674cb")
 		(property "Reference" "R212"
-			(at 171.45 97.7899 0)
+			(at 170.688 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20003,7 +20003,7 @@
 		(dnp no)
 		(uuid "964620ff-e236-4ccc-970a-73f86570fffa")
 		(property "Reference" "R213"
-			(at 171.45 105.4099 0)
+			(at 170.688 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20080,7 +20080,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3k"
+		(property "Value" "10k"
 			(at 208.788 115.57 0)
 			(effects
 				(font
@@ -20538,7 +20538,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "13k"
+		(property "Value" "18k"
 			(at 185.42 107.95 0)
 			(effects
 				(font
@@ -21248,8 +21248,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3k"
-			(at 244.348 110.49 0)
+		(property "Value" "10k"
+			(at 244.856 110.49 0)
 			(effects
 				(font
 					(size 0.889 0.889)
@@ -23223,7 +23223,7 @@
 				)
 			)
 		)
-		(property "Value" "12k"
+		(property "Value" "10k"
 			(at 137.16 121.158 90)
 			(effects
 				(font
